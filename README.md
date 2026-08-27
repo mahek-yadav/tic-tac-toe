@@ -6,11 +6,8 @@ Players can join the game using a username, get automatically assigned **X or O*
 
 ## 🔗 Live Demo
 
-Live Application:https://tic-tac-toe-gm7d.onrender.com
+Live Application: https://tic-tac-toe-gm7d.onrender.com
 
-Example:
-
-`https://your-tic-tac-toe-app.onrender.com`
 
 ## 📌 Features
 
